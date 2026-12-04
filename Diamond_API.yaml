@@ -165,4 +165,10 @@ paths:
                 description: Order not found
     put:
       summary: Update an order by its ID
+      parameters:
+        - name: orderId
+          in: path
+          required: True
+          schema:
+            type: string
   
