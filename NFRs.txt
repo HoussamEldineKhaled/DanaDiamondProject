@@ -1,0 +1,11 @@
+Non-functional Requirements:
+> Website must support a growing number of customers reaching potentially thousands of people.
+> Website must provide fast response to any user interaction even with growing customer base.
+> Website must provide transparent and accurate information on all pre-ordered and in-stock
+products.
+> Website must provide security protections to all customer information provided including
+credit card numbers, addresses, and full legal names.
+> Since the product will be sold locally, the website must accommodate a lebanese customer base
+and provide accessability to them.
+> Website must provide display accessability for any customer with any disability.
+> Website must be usable on all devices from PCs to hand held phones.

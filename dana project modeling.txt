@@ -1,0 +1,77 @@
+API to be used: REST
+
+
+Step 1: Extract nouns and verbs:
+
+Nouns                        Verbs
+------                       -------
+user                         create
+product                      customize
+order                        make financial transactions            
+address                      rate
+rating
+
+Step 2: Core Entities:
+
+[user]
+- id PK
+- first_name 
+- family_name
+- email Unique
+- is_admin
+
+[product]
+- id PK
+- order_id FK --> order.id
+- rating_id FK --> rating.id
+- product_name
+- product_category
+- price
+- is_in_stock
+- total_number_available
+
+
+[rating]
+- id PK
+- user_id FK --> user.id
+- product_id FK --> product.id
+- value
+- rating_time
+
+[order]
+- id PK
+- user_id FK --> user.id
+- address_id FK --> address.id
+- status
+- delivery_time
+- order_type
+
+
+[address]
+- id PK
+- user_id FK --> (user.id) Unique
+- city_town
+- street
+- area
+- building_name
+- floor_number
+
+
+Step 3: Relationships:
+
+[user] 1 ---- * [order] (via user_id)
+
+[user] 1 ---- 1 [address] (via user_id)
+
+[user] 1 ---- * [rating] (via user_id)
+
+[product] 1 ---- * [rating] (via product_id)
+
+[address] 1 ---- * [order] (via address_id)
+
+[order] 1 ---- * [product] (via order_id)
+
+
+
+
+

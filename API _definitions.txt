@@ -1,0 +1,42 @@
+
+
+1. Users: 
+
+POST /users
+GET /users
+GET /user/{user_id}
+
+2. Address:
+POST /addresses
+GET /address/{address_id}
+Patch /address/{address_id}
+
+3. order
+
+POST /orders
+GET /order/{order_id}
+PUT /order/{order_id}
+PATCH /order/{order_id}
+DELETE /order/{order_id}
+
+
+4. product:
+
+POST /products
+GET /products
+GET /product/{product_id}
+PUT /product/{product_id}
+PATCH /product/{product_id}
+DELETE /product/{product_id}
+
+5. rating:
+POST /ratings
+GET /ratings
+GET /rating/{rating_id}
+PATCH /rating/{rating_id}
+DELETE /rating/{rating_id}
+
+6. Many to many relationship:
+POST /order_products
+GET /order_products
+Patch /order_products/{order_id}

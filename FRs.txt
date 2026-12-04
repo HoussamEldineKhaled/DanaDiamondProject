@@ -1,0 +1,22 @@
+Functional Requirements:
+> Users must be able to navigate different product categories
+(diamond paintings, storage, pens, wax, etc) and choose their preferred product 
+if available in stock.
+
+> Users must be able to preorder products that are not yet in stock and have access 
+to information regarding when the product would be available and the number 
+of products arriving.
+> Users must be able to order products available in stock and have access to information
+regarding the delivery time and price.
+> Users must be able to create their own diamond paintings using their personal photographs, artwork, 
+or other images. They can customize image size, choose diamond shapes, crop images, and see their
+work result as a summary.
+> Users can save the products they choose to buy with in the website's "shopping cart". They
+can add and remove the products they choose.
+> Users should provide their personal information including their full name, phone number,
+delivery address, email, and add additional information as written text. They should also have 
+the option to provide special notes and preferences about their order. They are not required
+to log into any accounts and can complete orders as guests.
+> Users should be able to make financial transactions using Whish, visa, and other financial
+institutions
+> Users can rate their products through a rating system
