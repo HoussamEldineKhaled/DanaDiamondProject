@@ -173,8 +173,13 @@ paths:
           description: Order cannot be updated
 components:
   schemas:
-    User:
-      
+    Order:
+      type: Object
+      properties:
+        id:
+          type: String
+        
+
     
           
   
