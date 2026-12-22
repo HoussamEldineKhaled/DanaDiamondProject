@@ -346,8 +346,7 @@ components:
         addressId:
           type: integer
         status:
-          type: string
-          enum: [pending, processing, shipped, delivered, cancelled]
+          type: integer
         delivery_time:
           type: string
           format: date-time
@@ -363,13 +362,13 @@ components:
           type: integer
         street:
           type: string
-        city:
+        city_town:
           type: string
-        state:
+        area:
           type: string
-        zipCode:
+        building_name:
           type: string
-        country:
+        floor_number:
           type: string
     User:
       type: object
@@ -389,17 +388,17 @@ components:
       properties:
         id:
           type: integer
-        name:
+        product_name:
           type: string
         description:
           type: string
-        category:
+        product_category:
           type: string
           enum: [diamond_paintings, tools, storage, frames]
         price:
           type: number
           format: float
-        total_number:
+        total_number_available:
           type: integer
     Rating:
       type: object
@@ -416,7 +415,19 @@ components:
         rating_time:
           type: string
           format: date-time
-        
+    order_product:
+      type: object
+      properties:
+        order_id:
+          type: integer
+        product_id:
+          type: integer
+        quantity:
+          type: integer
+        unit_price:
+          type: number
+          format: float
+    
 
 
 

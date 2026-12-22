@@ -41,7 +41,7 @@ CREATE TABLE [order_product] (
   [order_id] int NOT NULL,
   [product_id] int NOT NULL,
   [quantity] int NOT NULL,
-  [unit_price] int NOT NULL
+  [unit_price] decimal(10,2) NOT NULL
 )
 GO
 
